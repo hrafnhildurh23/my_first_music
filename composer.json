@@ -16,10 +16,13 @@
     ],
     "require": {
         "composer/installers": "^2.3",
+        "drupal/blocache": "2.0.x-dev@dev",
         "drupal/core-composer-scaffold": "^11.4",
         "drupal/core-project-message": "^11.4",
         "drupal/core-recipe-unpack": "^11.4",
         "drupal/core-recommended": "^11.4",
+        "drupal/masquerade": "^2.2",
+        "drupal/search_api": "^1.43",
         "drush/drush": "^13.8"
     },
     "conflict": {
