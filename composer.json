@@ -24,6 +24,7 @@
         "drupal/masquerade": "^2.2",
         "drupal/module_filter": "^6.0",
         "drupal/search_api": "^1.43",
+        "drupal/search_api_autocomplete": "^1.12",
         "drush/drush": "^13.8"
     },
     "conflict": {
