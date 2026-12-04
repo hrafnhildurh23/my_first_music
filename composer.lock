@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "30c0953dd98304becb645e45da5d2bef",
+    "content-hash": "7351dbc922d542f3dd82de3082e6ee5f",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1946,6 +1946,63 @@
                 "irc": "irc://irc.freenode.org/drupal-search-api"
             },
             "published-time": "2026-07-22T13:28:01+00:00"
+        },
+        {
+            "name": "drupal/solo",
+            "version": "1.0.39",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/solo.git",
+                "reference": "1.0.39"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/solo-1.0.39.zip",
+                "reference": "1.0.39",
+                "shasum": "fc4ac2cde8dfd6a88a551447186c1abb2c1eac04"
+            },
+            "require": {
+                "drupal/core": "^10.1 || ^11 || ^12"
+            },
+            "type": "drupal-theme",
+            "extra": {
+                "drupal": {
+                    "version": "1.0.39",
+                    "datestamp": "1792629372",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Alaa Haddad",
+                    "homepage": "https://alaahaddad.com",
+                    "email": "info@alaahaddad.com",
+                    "role": "Maintainer"
+                },
+                {
+                    "name": "Flash Web Center LLC",
+                    "homepage": "https://flashwebcenter.com",
+                    "role": "Organization"
+                }
+            ],
+            "description": "Modern, standalone Drupal theme built with pure JavaScript and W3.CSS framework. No jQuery dependency, mobile-first design, extensive regions, and built-in color schemes.",
+            "homepage": "https://www.drupal.org/project/solo",
+            "keywords": [
+                "Actively maintained"
+            ],
+            "support": {
+                "source": "https://git.drupalcode.org/project/solo",
+                "issues": "https://www.drupal.org/project/issues/solo",
+                "docs": "https://www.drupal.org/node/3405889/"
+            },
+            "published-time": "2026-10-22T00:35:50+00:00"
         },
         {
             "name": "drush/drush",
